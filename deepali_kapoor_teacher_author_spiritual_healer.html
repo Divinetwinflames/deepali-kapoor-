@@ -1,0 +1,1716 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Deepali Kapoor — Teacher, Author, Spiritual Healer, and Twin Flame Coach. Explore 1:1 guidance, Reiki attunements, inner-work courses, and her book 'You Are Your Own Great Healer'." />
+  <meta name="keywords" content="Deepali Kapoor, Teacher, Author, Spiritual Healer, Twin Flame Coach, Reiki Master, You Are Your Own Great Healer, Divine Twinflames 1111" />
+  <meta name="author" content="Deepali Kapoor" />
+  <title>Deepali Kapoor | Teacher • Author • Spiritual Healer</title>
+
+  <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ==========================================================================
+       1. DESIGN TOKENS & CSS VARIABLES
+       ========================================================================== */
+    :root {
+      --bg-cream: #FAF7F2;
+      --bg-sand: #F2ECE1;
+      --bg-card: #FFFFFF;
+      --accent-gold: #C5A059;
+      --accent-gold-light: #DFC388;
+      --accent-gold-dark: #A6823D;
+      --text-charcoal: #2C2A29;
+      --text-taupe: #6E6862;
+      --border-subtle: rgba(44, 42, 41, 0.1);
+      --border-gold: rgba(197, 160, 89, 0.38);
+
+      --font-serif: 'Cormorant Garamond', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+      --radius-sm: 12px;
+      --radius-md: 20px;
+      --radius-lg: 28px;
+      --radius-pill: 999px;
+
+      --shadow-soft: 0 12px 36px -8px rgba(44, 42, 41, 0.06);
+      --shadow-elevated: 0 20px 44px -12px rgba(44, 42, 41, 0.11);
+      --transition-smooth: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+      --container-max: 1140px;
+    }
+
+    /* ==========================================================================
+       2. RESET & BASE STYLES
+       ========================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      background-color: var(--bg-cream);
+      color: var(--text-charcoal);
+      font-family: var(--font-sans);
+      line-height: 1.68;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4, .serif {
+      font-family: var(--font-serif);
+      font-weight: 600;
+      line-height: 1.15;
+      color: var(--text-charcoal);
+    }
+
+    p {
+      color: var(--text-taupe);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+      transition: var(--transition-smooth);
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+      font-size: inherit;
+    }
+
+    ::selection {
+      background-color: rgba(197, 160, 89, 0.25);
+      color: var(--text-charcoal);
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    .section {
+      padding: 5.5rem 0;
+    }
+
+    .section-sand {
+      background-color: var(--bg-sand);
+      border-top: 1px solid var(--border-subtle);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--accent-gold-dark);
+      margin-bottom: 0.75rem;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 3.5rem;
+    }
+
+    .section-header h2 {
+      font-size: clamp(2.25rem, 4.5vw, 3.25rem);
+      margin-bottom: 1rem;
+    }
+
+    .section-header p {
+      font-size: 1.05rem;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.95rem 2rem;
+      border-radius: var(--radius-pill);
+      font-size: 0.92rem;
+      font-weight: 500;
+      letter-spacing: 0.03em;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: var(--transition-smooth);
+      text-align: center;
+    }
+
+    .btn-primary {
+      background-color: var(--text-charcoal);
+      color: var(--bg-cream);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .btn-primary:hover {
+      background-color: #1A1918;
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-elevated);
+    }
+
+    .btn-outline {
+      background-color: var(--bg-card);
+      color: var(--text-charcoal);
+      border-color: var(--border-gold);
+    }
+
+    .btn-outline:hover {
+      background-color: var(--bg-sand);
+      border-color: var(--accent-gold);
+      transform: translateY(-2px);
+    }
+
+    .btn-gold {
+      background-color: var(--accent-gold);
+      color: #FFFFFF;
+      font-weight: 600;
+    }
+
+    .btn-gold:hover {
+      background-color: var(--accent-gold-dark);
+      transform: translateY(-2px);
+    }
+
+    /* ==========================================================================
+       3. STICKY NAVIGATION BAR
+       ========================================================================== */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background-color: rgba(250, 247, 242, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-subtle);
+      transition: var(--transition-smooth);
+    }
+
+    .navbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 80px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .brand-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background-color: var(--text-charcoal);
+      color: var(--accent-gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-name {
+      font-family: var(--font-serif);
+      font-size: 1.55rem;
+      font-weight: 600;
+      line-height: 1;
+      color: var(--text-charcoal);
+    }
+
+    .brand-sub {
+      font-size: 0.68rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--text-taupe);
+      margin-top: 0.25rem;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+    }
+
+    .nav-links a {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--text-charcoal);
+      position: relative;
+    }
+
+    .nav-links a:not(.nav-cta)::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 0;
+      height: 1.5px;
+      background-color: var(--accent-gold);
+      transition: width 0.3s ease;
+    }
+
+    .nav-links a:not(.nav-cta):hover::after {
+      width: 100%;
+    }
+
+    .nav-links a.nav-cta {
+      padding: 0.65rem 1.4rem;
+      border-radius: var(--radius-pill);
+      background-color: var(--text-charcoal);
+      color: var(--bg-cream);
+      font-size: 0.85rem;
+    }
+
+    .nav-links a.nav-cta:hover {
+      background-color: var(--accent-gold-dark);
+    }
+
+    .hamburger {
+      display: none;
+      background: transparent;
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      padding: 0.55rem;
+      color: var(--text-charcoal);
+      cursor: pointer;
+    }
+
+    .mobile-drawer {
+      display: none;
+      flex-direction: column;
+      background-color: var(--bg-cream);
+      border-bottom: 1px solid var(--border-subtle);
+      padding: 1rem 1.5rem 1.75rem;
+      gap: 0.75rem;
+    }
+
+    .mobile-drawer.open {
+      display: flex;
+    }
+
+    .mobile-drawer a {
+      padding: 0.65rem 0;
+      font-size: 1rem;
+      font-weight: 500;
+      color: var(--text-charcoal);
+      border-bottom: 1px solid rgba(44, 42, 41, 0.06);
+    }
+
+    .mobile-drawer a:last-child {
+      border-bottom: none;
+      margin-top: 0.5rem;
+      text-align: center;
+      background-color: var(--text-charcoal);
+      color: var(--bg-cream);
+      border-radius: var(--radius-pill);
+      padding: 0.85rem;
+    }
+
+    /* ==========================================================================
+       4. HERO SECTION
+       ========================================================================== */
+    .hero {
+      position: relative;
+      padding: 5.5rem 0 6rem;
+      text-align: center;
+      background-image: radial-gradient(rgba(197, 160, 89, 0.16) 1px, transparent 1px);
+      background-size: 30px 30px;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 10%;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 520px;
+      height: 520px;
+      background: radial-gradient(circle, rgba(197, 160, 89, 0.14) 0%, rgba(250, 247, 242, 0) 70%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .butterfly-emblem {
+      width: 124px;
+      height: 124px;
+      margin: 0 auto 1.5rem;
+      animation: floatGentle 6.5s ease-in-out infinite;
+    }
+
+    @keyframes floatGentle {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+    }
+
+    .hero-name-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 0.45rem 1.25rem;
+      border-radius: var(--radius-pill);
+      background-color: var(--bg-sand);
+      border: 1px solid var(--border-gold);
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--text-charcoal);
+      margin-bottom: 1.25rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.75rem, 6vw, 4.75rem);
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      margin-bottom: 1.25rem;
+      color: var(--text-charcoal);
+    }
+
+    .hero-subtitle {
+      font-size: clamp(1.05rem, 2vw, 1.22rem);
+      max-width: 650px;
+      margin: 0 auto 2.5rem;
+      color: var(--text-taupe);
+      line-height: 1.75;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem;
+    }
+
+    /* ==========================================================================
+       5. ABOUT SECTION (THREE PILLARS)
+       ========================================================================== */
+    .about-intro {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 3.5rem;
+      align-items: center;
+      margin-bottom: 4rem;
+    }
+
+    .about-narrative h2 {
+      font-size: clamp(2.15rem, 4vw, 3rem);
+      margin-bottom: 1.25rem;
+    }
+
+    .about-narrative p {
+      margin-bottom: 1.1rem;
+      font-size: 1.02rem;
+    }
+
+    .about-quote-box {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-lg);
+      padding: 2.5rem;
+      box-shadow: var(--shadow-soft);
+      position: relative;
+    }
+
+    .about-quote-box blockquote {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.65rem;
+      line-height: 1.45;
+      color: var(--text-charcoal);
+      margin-bottom: 1.25rem;
+    }
+
+    .about-quote-author {
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--accent-gold-dark);
+    }
+
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.75rem;
+    }
+
+    .pillar-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 2.25rem 2rem;
+      box-shadow: var(--shadow-soft);
+      transition: var(--transition-smooth);
+    }
+
+    .pillar-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--border-gold);
+    }
+
+    .pillar-number {
+      font-family: var(--font-serif);
+      font-size: 1.8rem;
+      font-style: italic;
+      color: var(--accent-gold);
+      margin-bottom: 0.75rem;
+      display: block;
+    }
+
+    .pillar-card h3 {
+      font-size: 1.65rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .pillar-card p {
+      font-size: 0.95rem;
+    }
+
+    /* ==========================================================================
+       6. INTERACTIVE OFFERINGS TABS
+       ========================================================================== */
+    .tabs-nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.75rem;
+      margin-bottom: 3rem;
+    }
+
+    .tab-btn {
+      padding: 0.85rem 1.75rem;
+      border-radius: var(--radius-pill);
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-charcoal);
+      font-size: 0.92rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: var(--transition-smooth);
+    }
+
+    .tab-btn:hover {
+      border-color: var(--accent-gold);
+    }
+
+    .tab-btn.active {
+      background-color: var(--text-charcoal);
+      color: var(--bg-cream);
+      border-color: var(--text-charcoal);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .tab-panel {
+      display: none;
+      animation: fadeUp 0.45s ease forwards;
+    }
+
+    .tab-panel.active {
+      display: block;
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(12px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .offerings-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.75rem;
+    }
+
+    .offering-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 2.25rem 2rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: var(--shadow-soft);
+      transition: var(--transition-smooth);
+    }
+
+    .offering-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--border-gold);
+    }
+
+    .offering-badge {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      padding: 0.35rem 0.85rem;
+      border-radius: var(--radius-pill);
+      background-color: var(--bg-sand);
+      color: var(--accent-gold-dark);
+      margin-bottom: 1.25rem;
+    }
+
+    .offering-card h3 {
+      font-size: 1.7rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .offering-card p {
+      font-size: 0.95rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .offering-link {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text-charcoal);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .offering-link:hover {
+      color: var(--accent-gold-dark);
+    }
+
+    /* Featured Book Showcase inside Tab 3 */
+    .book-showcase {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-lg);
+      padding: 3rem;
+      display: grid;
+      grid-template-columns: 240px 1fr;
+      gap: 3rem;
+      align-items: center;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .book-cover-art {
+      background: linear-gradient(145deg, #2C2A29 0%, #3E3935 100%);
+      border-radius: var(--radius-md);
+      padding: 2.25rem 1.5rem;
+      text-align: center;
+      color: var(--bg-cream);
+      border: 1px solid var(--accent-gold);
+      box-shadow: var(--shadow-elevated);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 330px;
+    }
+
+    .book-cover-art .book-subtitle-top {
+      font-size: 0.68rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--accent-gold-light);
+    }
+
+    .book-cover-art h4 {
+      font-family: var(--font-serif);
+      font-size: 1.85rem;
+      color: var(--bg-cream);
+      line-height: 1.2;
+      margin: 1rem 0;
+    }
+
+    .book-cover-art .book-author-bottom {
+      font-size: 0.78rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--accent-gold);
+    }
+
+    .book-details h3 {
+      font-size: 2.2rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .book-details > p {
+      margin-bottom: 1.5rem;
+      font-size: 1rem;
+    }
+
+    .book-takeaways {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.85rem 1.5rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .book-takeaways li {
+      font-size: 0.92rem;
+      color: var(--text-charcoal);
+      display: flex;
+      align-items: flex-start;
+      gap: 0.5rem;
+    }
+
+    .book-takeaways li span {
+      color: var(--accent-gold);
+      font-weight: 700;
+    }
+
+    .reflection-prompt-box {
+      background-color: var(--bg-sand);
+      border-left: 3px solid var(--accent-gold);
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      padding: 1.25rem 1.5rem;
+    }
+
+    .reflection-prompt-box strong {
+      display: block;
+      font-size: 0.75rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--accent-gold-dark);
+      margin-bottom: 0.35rem;
+    }
+
+    .reflection-prompt-box p {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.25rem;
+      color: var(--text-charcoal);
+    }
+
+    /* ==========================================================================
+       7. DAILY AFFIRMATION / REFLECTIVE HEALING INSIGHT GENERATOR
+       ========================================================================== */
+    .wisdom-card-wrapper {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .wisdom-oracle-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-lg);
+      padding: 3.5rem 2.5rem;
+      text-align: center;
+      box-shadow: var(--shadow-soft);
+      position: relative;
+    }
+
+    .oracle-theme-tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent-gold-dark);
+      background-color: var(--bg-sand);
+      padding: 0.4rem 1.1rem;
+      border-radius: var(--radius-pill);
+      margin-bottom: 1.5rem;
+    }
+
+    .oracle-quote {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: clamp(1.65rem, 3.2vw, 2.35rem);
+      line-height: 1.38;
+      color: var(--text-charcoal);
+      margin-bottom: 1.25rem;
+      transition: opacity 0.3s ease;
+    }
+
+    .oracle-reflection {
+      font-size: 0.98rem;
+      color: var(--text-taupe);
+      max-width: 580px;
+      margin: 0 auto 2.25rem;
+      transition: opacity 0.3s ease;
+    }
+
+    .oracle-fade {
+      opacity: 0;
+    }
+
+    /* ==========================================================================
+       8. MEDIA & CONNECT / BOOKING SECTION
+       ========================================================================== */
+    .connect-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 3rem;
+      align-items: start;
+    }
+
+    .connect-channels {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    .channel-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 1.35rem 1.6rem;
+      box-shadow: var(--shadow-soft);
+      transition: var(--transition-smooth);
+    }
+
+    .channel-card:hover {
+      border-color: var(--accent-gold);
+      transform: translateY(-2px);
+    }
+
+    .channel-info {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .channel-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 14px;
+      background-color: var(--bg-sand);
+      color: var(--text-charcoal);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .channel-label {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent-gold-dark);
+      display: block;
+    }
+
+    .channel-title {
+      font-family: var(--font-serif);
+      font-size: 1.4rem;
+      font-weight: 600;
+      color: var(--text-charcoal);
+    }
+
+    .channel-arrow {
+      font-size: 1.2rem;
+      color: var(--text-taupe);
+    }
+
+    /* Inquiry Form */
+    .inquiry-box {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 2.75rem;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .inquiry-box h3 {
+      font-size: 2rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .inquiry-box > p {
+      font-size: 0.95rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.15rem;
+    }
+
+    .form-group {
+      margin-bottom: 1.25rem;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-charcoal);
+      margin-bottom: 0.45rem;
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 0.85rem 1.1rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-subtle);
+      background-color: var(--bg-cream);
+      color: var(--text-charcoal);
+      transition: border-color 0.25s ease;
+    }
+
+    .form-control:focus {
+      outline: none;
+      border-color: var(--accent-gold);
+      background-color: #FFFFFF;
+    }
+
+    .error-msg {
+      display: none;
+      font-size: 0.8rem;
+      color: #B4433C;
+      margin-top: 0.35rem;
+    }
+
+    .form-group.has-error .form-control {
+      border-color: #B4433C;
+    }
+
+    .form-group.has-error .error-msg {
+      display: block;
+    }
+
+    .form-confirmation {
+      display: none;
+      background-color: var(--bg-sand);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-md);
+      padding: 2rem;
+      text-align: center;
+    }
+
+    .form-confirmation.visible {
+      display: block;
+      animation: fadeUp 0.4s ease forwards;
+    }
+
+    .form-confirmation h4 {
+      font-size: 1.75rem;
+      margin-bottom: 0.65rem;
+    }
+
+    .form-confirmation p {
+      font-size: 0.95rem;
+      margin-bottom: 1.35rem;
+    }
+
+    /* ==========================================================================
+       9. FOOTER
+       ========================================================================== */
+    .footer {
+      background-color: var(--text-charcoal);
+      color: var(--bg-cream);
+      padding: 3.75rem 0 2.5rem;
+    }
+
+    .footer-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+      padding-bottom: 2.25rem;
+      border-bottom: 1px solid rgba(250, 247, 242, 0.12);
+    }
+
+    .footer-brand h3 {
+      font-family: var(--font-serif);
+      font-size: 1.9rem;
+      color: var(--bg-cream);
+    }
+
+    .footer-brand span {
+      font-size: 0.75rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--accent-gold);
+    }
+
+    .footer-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+    }
+
+    .footer-nav a {
+      font-size: 0.88rem;
+      color: rgba(250, 247, 242, 0.78);
+    }
+
+    .footer-nav a:hover {
+      color: var(--accent-gold);
+    }
+
+    .footer-bottom {
+      padding-top: 1.75rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1rem;
+      font-size: 0.82rem;
+      color: rgba(250, 247, 242, 0.6);
+    }
+
+    /* ==========================================================================
+       10. RESPONSIVE BREAKPOINTS
+       ========================================================================== */
+    @media (max-width: 960px) {
+      .about-intro {
+        grid-template-columns: 1fr;
+        gap: 2.25rem;
+      }
+
+      .pillars-grid,
+      .offerings-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .book-showcase {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 2.25rem;
+      }
+
+      .book-cover-art {
+        max-width: 240px;
+        margin: 0 auto;
+      }
+
+      .book-takeaways {
+        grid-template-columns: 1fr;
+        text-align: left;
+      }
+
+      .connect-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+      }
+
+      .hamburger {
+        display: inline-flex;
+      }
+
+      .section {
+        padding: 4rem 0;
+      }
+
+      .pillars-grid,
+      .offerings-grid,
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+
+      .inquiry-box,
+      .wisdom-oracle-card {
+        padding: 2rem 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ==================== STICKY NAVIGATION ==================== -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-inner">
+      <a href="#home" class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 4v16" />
+            <path d="M12 8c-2.5-3.5-7.5-4-8.5 0s2.5 6 8.5 5" />
+            <path d="M12 8c2.5-3.5 7.5-4 8.5 0s-2.5 6-8.5 5" />
+            <path d="M12 13c-3 .5-6.5 3-5.5 5.5s4.5 1 5.5-2.5" />
+            <path d="M12 13c3 .5 6.5 3 5.5 5.5s-4.5 1-5.5-2.5" />
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">Deepali Kapoor</span>
+          <span class="brand-sub">Divine Twinflames 1111</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#offerings">Offerings</a>
+        <a href="#wisdom">Books &amp; Wisdom</a>
+        <a href="#media">YouTube / Media</a>
+        <a href="#connect" class="nav-cta">Connect</a>
+      </nav>
+
+      <!-- Mobile Hamburger Toggle -->
+      <button class="hamburger" id="hamburgerBtn" aria-label="Toggle Menu" aria-expanded="false">
+        <svg id="hamburgerIcon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav class="mobile-drawer" id="mobileDrawer" aria-label="Mobile Navigation">
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#offerings" class="mobile-link">Offerings</a>
+      <a href="#wisdom" class="mobile-link">Books &amp; Wisdom</a>
+      <a href="#media" class="mobile-link">YouTube / Media</a>
+      <a href="#connect" class="mobile-link">Book a 1:1 Session</a>
+    </nav>
+  </header>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section class="hero" id="home">
+    <div class="container hero-content">
+      <!-- Custom Inline SVG Sacred Geometry Butterfly Motif -->
+      <div class="butterfly-emblem" aria-hidden="true">
+        <svg viewBox="0 0 160 160" width="124" height="124" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="80" cy="80" r="74" stroke="#C5A059" stroke-width="0.9" stroke-dasharray="3 4" />
+          <circle cx="80" cy="80" r="58" stroke="#2C2A29" stroke-width="0.7" stroke-opacity="0.25" />
+          <polygon points="80,12 148,80 80,148 12,80" stroke="#C5A059" stroke-width="0.85" stroke-opacity="0.65" />
+          <polygon points="80,26 134,80 80,134 26,80" stroke="#6E6862" stroke-width="0.7" stroke-opacity="0.4" />
+          <!-- Butterfly Central Axis & Antennae -->
+          <path d="M80 46V114" stroke="#2C2A29" stroke-width="1.5" stroke-linecap="round" />
+          <path d="M80 50C77 45 73 43 70 44" stroke="#2C2A29" stroke-width="1.1" stroke-linecap="round" />
+          <path d="M80 50C83 45 87 43 90 44" stroke="#2C2A29" stroke-width="1.1" stroke-linecap="round" />
+          <!-- Upper Wings -->
+          <path d="M80 64C67 45 40 44 37 64C34 81 57 86 80 82" fill="rgba(197, 160, 89, 0.2)" stroke="#C5A059" stroke-width="1.5" />
+          <path d="M80 64C93 45 120 44 123 64C126 81 103 86 80 82" fill="rgba(197, 160, 89, 0.2)" stroke="#C5A059" stroke-width="1.5" />
+          <!-- Lower Wings -->
+          <path d="M80 82C62 83 46 96 52 110C58 121 75 110 80 96" fill="rgba(242, 236, 225, 0.85)" stroke="#2C2A29" stroke-width="1.25" />
+          <path d="M80 82C98 83 114 96 108 110C102 121 85 110 80 96" fill="rgba(242, 236, 225, 0.85)" stroke="#2C2A29" stroke-width="1.25" />
+          <circle cx="80" cy="79" r="3.2" fill="#C5A059" />
+        </svg>
+      </div>
+
+      <div class="hero-name-pill">Deepali Kapoor &bull; Twin Flame Coach</div>
+
+      <h1>Teacher. Author. Spiritual Healer.</h1>
+
+      <p class="hero-subtitle">
+        A compassionate sanctuary dedicated to inner work, emotional alignment, and self-healing—empowering awakening souls to release attachment wounds and return home to inner stillness.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#offerings" class="btn btn-primary">Explore Offerings</a>
+        <a href="#connect" class="btn btn-outline">Book a 1:1 Session</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ABOUT SECTION (THREE PILLARS) ==================== -->
+  <section class="section section-sand" id="about">
+    <div class="container">
+      <div class="about-intro">
+        <div class="about-narrative">
+          <span class="eyebrow">About Deepali Kapoor</span>
+          <h2>Grounded Wisdom for Deep Soul Awakening</h2>
+          <p>
+            Spiritual awakening is rarely a neat linear path; it is an invitation to shed conditioned layers, face emotional triggers with grace, and rediscover your own sovereign light.
+          </p>
+          <p>
+            Through her platform <a href="https://divinetwinflame1111.com" target="_blank" rel="noopener noreferrer" style="color: var(--text-charcoal); font-weight: 600; border-bottom: 1.5px solid var(--accent-gold);">divinetwinflame1111.com</a> and her YouTube community <strong>Divine Twinflames 1111</strong>, Deepali Kapoor bridges mystical insight with practical emotional mastery—helping seekers move from anxious longing into grounded self-love.
+          </p>
+        </div>
+
+        <div class="about-quote-box">
+          <blockquote>
+            “Healing does not mean erasing your past; it means reclaiming your energy from what once hurt you so your soul can finally breathe.”
+          </blockquote>
+          <span class="about-quote-author">— Deepali Kapoor</span>
+        </div>
+      </div>
+
+      <!-- Three Pillars -->
+      <div class="pillars-grid">
+        <article class="pillar-card">
+          <span class="pillar-number">I.</span>
+          <h3>Educator &amp; Mentor</h3>
+          <p>
+            Guiding students step-by-step through Usui Reiki, Money Reiki, and structured inner-work frameworks that build lasting self-trust and energetic hygiene.
+          </p>
+        </article>
+
+        <article class="pillar-card">
+          <span class="pillar-number">II.</span>
+          <h3>Published Author</h3>
+          <p>
+            Author of <em>“You Are Your Own Great Healer”</em>—offering soulful reflections, practical self-inquiry prompts, and compassionate clarity for awakening hearts.
+          </p>
+        </article>
+
+        <article class="pillar-card">
+          <span class="pillar-number">III.</span>
+          <h3>Spiritual Healer &amp; Twin Flame Coach</h3>
+          <p>
+            Holding safe, grounded 1:1 counseling spaces to heal separation triggers, cultivate healthy emotional detachment, and restore chakra alignment.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== INTERACTIVE OFFERINGS TABS ==================== -->
+  <section class="section" id="offerings">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Sacred Pathways</span>
+        <h2>Offerings, Courses &amp; Teachings</h2>
+        <p>
+          Select a pathway below to explore 1:1 spiritual counseling, Reiki attunement certifications, and Deepali’s featured written teachings.
+        </p>
+      </div>
+
+      <!-- Tabs Navigation -->
+      <div class="tabs-nav" role="tablist" aria-label="Offerings Categories">
+        <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-target="tab-guidance">
+          1:1 Guidance &amp; Healing
+        </button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-target="tab-courses">
+          Courses &amp; Workshops
+        </button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-target="tab-books">
+          Books &amp; Teachings
+        </button>
+      </div>
+
+      <!-- TAB 1: 1:1 Guidance & Healing -->
+      <div class="tab-panel active" id="tab-guidance" role="tabpanel">
+        <div class="offerings-grid">
+          <article class="offering-card">
+            <div>
+              <span class="offering-badge">Private Consultation</span>
+              <h3>Twin Flame Counseling</h3>
+              <p>
+                Clarity-driven, grounded 1:1 mentorship to help you navigate runner/chaser dynamics, separation pain, and soul alignment without spiritual bypassing.
+              </p>
+            </div>
+            <a href="#connect" class="offering-link select-service" data-service="Twin Flame Counseling (1:1)">
+              Book 1:1 Session &rarr;
+            </a>
+          </article>
+
+          <article class="offering-card">
+            <div>
+              <span class="offering-badge">Inner Work</span>
+              <h3>Trigger &amp; Emotional Detachment Healing</h3>
+              <p>
+                Compassionate deep-dive sessions focused on identifying core emotional wounds, releasing obsessive energy cords, and anchoring into peaceful surrender.
+              </p>
+            </div>
+            <a href="#connect" class="offering-link select-service" data-service="Trigger & Emotional Detachment Healing">
+              Schedule Healing &rarr;
+            </a>
+          </article>
+
+          <article class="offering-card">
+            <div>
+              <span class="offering-badge">Distant &amp; In-Person</span>
+              <h3>Reiki &amp; Energy Alignment</h3>
+              <p>
+                Restorative energy healing sessions designed to clear stagnant auric heaviness, balance your seven chakras, and calm an overwhelmed nervous system.
+              </p>
+            </div>
+            <a href="#connect" class="offering-link select-service" data-service="Reiki & Energy Alignment Session">
+              Request Alignment &rarr;
+            </a>
+          </article>
+        </div>
+      </div>
+
+      <!-- TAB 2: Courses & Workshops -->
+      <div class="tab-panel" id="tab-courses" role="tabpanel">
+        <div class="offerings-grid">
+          <article class="offering-card">
+            <div>
+              <span class="offering-badge">Certified Lineage Training</span>
+              <h3>Reiki Level 1, 2 &amp; Master Attunements</h3>
+              <p>
+                Complete sacred training in Usui Reiki—covering self-healing hand positions, distant healing symbols, energy protection, and Mastership attunements.
+              </p>
+            </div>
+            <a href="#connect" class="offering-link select-service" data-service="Reiki Level 1, 2 & Master Attunements">
+              Inquire About Attunement &rarr;
+            </a>
+          </article>
+
+          <article class="offering-card">
+            <div>
+              <span class="offering-badge">Abundance &amp; Flow</span>
+              <h3>Money Reiki</h3>
+              <p>
+                A specialized energetic modality addressing scarcity blocks, financial anxiety, and ancestral money wounds so you can receive abundance with ease.
+              </p>
+            </div>
+            <a href="#connect" class="offering-link select-service" data-service="Money Reiki Workshop">
+              Explore Money Reiki &rarr;
+            </a>
+          </article>
+
+          <article class="offering-card">
+            <div>
+              <span class="offering-badge">Self-Mastery</span>
+              <h3>Inner Work &amp; Surrender Mastery</h3>
+              <p>
+                A structured experiential workshop teaching practical emotional regulation, inner-child nurturing, and the true meaning of conscious surrender.
+              </p>
+            </div>
+            <a href="#connect" class="offering-link select-service" data-service="Inner Work & Surrender Mastery">
+              Join Next Cohort &rarr;
+            </a>
+          </article>
+        </div>
+      </div>
+
+      <!-- TAB 3: Books & Teachings -->
+      <div class="tab-panel" id="tab-books" role="tabpanel">
+        <div class="book-showcase">
+          <div class="book-cover-art">
+            <span class="book-subtitle-top">A Soulful Guide to Self-Healing</span>
+            <h4>You Are Your Own Great Healer</h4>
+            <span class="book-author-bottom">Deepali Kapoor</span>
+          </div>
+
+          <div class="book-details">
+            <span class="eyebrow">Published Book &amp; Teachings</span>
+            <h3>You Are Your Own Great Healer</h3>
+            <p>
+              Written as a gentle companion for seekers navigating emotional turbulence and spiritual awakening, this book reminds you that the medicine you have been searching for outside already resides within your own awareness.
+            </p>
+
+            <ul class="book-takeaways">
+              <li><span>&#10003;</span> Transforming emotional triggers into doorways of self-awareness</li>
+              <li><span>&#10003;</span> Releasing codependency &amp; cultivating healthy detachment</li>
+              <li><span>&#10003;</span> Daily grounding practices &amp; energetic self-care rituals</li>
+              <li><span>&#10003;</span> Reclaiming inner sovereignty on the Twin Flame journey</li>
+            </ul>
+
+            <div class="reflection-prompt-box">
+              <strong>Reflection Prompt from the Book</strong>
+              <p>“If you stopped waiting for someone else to validate your worth today, how gently would you begin treating yourself?”</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FEATURED WISDOM / DAILY AFFIRMATION ORACLE ==================== -->
+  <section class="section section-sand" id="wisdom">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Contemplative Pause</span>
+        <h2>Daily Healing Insight &amp; Affirmation</h2>
+        <p>
+          Take a slow breath, center your awareness in your heart, and draw a reflective healing insight for your journey today.
+        </p>
+      </div>
+
+      <div class="wisdom-card-wrapper">
+        <div class="wisdom-oracle-card">
+          <span class="oracle-theme-tag" id="oracleTheme">Conscious Surrender</span>
+          <blockquote class="oracle-quote" id="oracleQuote">
+            “Surrender is not giving up on love; it is releasing the exhausting need to control when and how your path unfolds.”
+          </blockquote>
+          <p class="oracle-reflection" id="oracleReflection">
+            Reflection: Notice where your body feels tense today. Exhale slowly and allow the universe to carry what is beyond your control.
+          </p>
+          <button type="button" class="btn btn-gold" id="drawInsightBtn">
+            &#10022; Draw Another Healing Insight
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== YOUTUBE / MEDIA & CONNECT / BOOKING ==================== -->
+  <section class="section" id="connect">
+    <div class="container">
+      <div class="section-header" id="media">
+        <span class="eyebrow">Sacred Sanctuary &amp; Media</span>
+        <h2>Connect, Watch &amp; Book a Session</h2>
+        <p>
+          Explore video teachings on YouTube, visit the official website, or send an inquiry to reserve a 1:1 session or Reiki attunement.
+        </p>
+      </div>
+
+      <div class="connect-grid">
+        <!-- Direct Links & Media Channels -->
+        <div class="connect-channels">
+          <!-- WhatsApp Booking Button -->
+          <a href="https://wa.me/?text=Namaste%20Deepali%20ji%2C%20I%20would%20love%20to%20book%20a%201%3A1%20session%20or%20inquire%20about%20your%20courses." target="_blank" rel="noopener noreferrer" class="channel-card">
+            <div class="channel-info">
+              <div class="channel-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                </svg>
+              </div>
+              <div>
+                <span class="channel-label">Direct Session Booking</span>
+                <span class="channel-title">Book via WhatsApp</span>
+              </div>
+            </div>
+            <span class="channel-arrow">&#8599;</span>
+          </a>
+
+          <!-- YouTube Channel: Divine Twinflames 1111 -->
+          <a href="https://www.youtube.com/@divinetwinflame1111" target="_blank" rel="noopener noreferrer" class="channel-card">
+            <div class="channel-info">
+              <div class="channel-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+                </svg>
+              </div>
+              <div>
+                <span class="channel-label">YouTube Teachings</span>
+                <span class="channel-title">Divine Twinflames 1111</span>
+              </div>
+            </div>
+            <span class="channel-arrow">&#8599;</span>
+          </a>
+
+          <!-- Official Website: divinetwinflame1111.com -->
+          <a href="https://divinetwinflame1111.com" target="_blank" rel="noopener noreferrer" class="channel-card">
+            <div class="channel-info">
+              <div class="channel-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10" />
+                  <line x1="2" y1="12" x2="22" y2="12" />
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                </svg>
+              </div>
+              <div>
+                <span class="channel-label">Official Sanctuary Website</span>
+                <span class="channel-title">divinetwinflame1111.com</span>
+              </div>
+            </div>
+            <span class="channel-arrow">&#8599;</span>
+          </a>
+        </div>
+
+        <!-- Client Inquiry Form -->
+        <div class="inquiry-box">
+          <h3>Send a Sacred Inquiry</h3>
+          <p>Share your name, preferred offering, and intention below. You will receive a personal response with scheduling details.</p>
+
+          <form id="clientForm" novalidate>
+            <div class="form-row">
+              <div class="form-group" id="groupName">
+                <label for="clientName">Full Name *</label>
+                <input type="text" id="clientName" class="form-control" placeholder="e.g., Meera Verma" required />
+                <span class="error-msg">Please enter your full name.</span>
+              </div>
+
+              <div class="form-group" id="groupEmail">
+                <label for="clientEmail">Email Address *</label>
+                <input type="email" id="clientEmail" class="form-control" placeholder="you@example.com" required />
+                <span class="error-msg">Please enter a valid email address.</span>
+              </div>
+            </div>
+
+            <div class="form-group" id="groupService">
+              <label for="clientService">Offering or Course *</label>
+              <select id="clientService" class="form-control">
+                <option value="Twin Flame Counseling (1:1)">Twin Flame Counseling (1:1)</option>
+                <option value="Trigger & Emotional Detachment Healing">Trigger &amp; Emotional Detachment Healing</option>
+                <option value="Reiki & Energy Alignment Session">Reiki &amp; Energy Alignment Session</option>
+                <option value="Reiki Level 1, 2 & Master Attunements">Course: Reiki Level 1, 2 &amp; Master Attunements</option>
+                <option value="Money Reiki Workshop">Workshop: Money Reiki</option>
+                <option value="Inner Work & Surrender Mastery">Workshop: Inner Work &amp; Surrender Mastery</option>
+                <option value="Book Inquiry: You Are Your Own Great Healer">Book: You Are Your Own Great Healer</option>
+              </select>
+            </div>
+
+            <div class="form-group" id="groupMessage">
+              <label for="clientMessage">Your Intention or Question *</label>
+              <textarea id="clientMessage" rows="4" class="form-control" placeholder="Briefly share what you are seeking guidance or healing for..." required></textarea>
+              <span class="error-msg">Please share a brief message (at least 10 characters).</span>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Inquiry</button>
+          </form>
+
+          <!-- Confirmation State -->
+          <div class="form-confirmation" id="formConfirmation" role="status" aria-live="polite">
+            <h4>Namaste &amp; Thank You</h4>
+            <p id="confirmationMessage"></p>
+            <button type="button" class="btn btn-outline" id="newInquiryBtn">Send Another Message</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <h3>Deepali Kapoor</h3>
+          <span>Teacher &bull; Author &bull; Spiritual Healer</span>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer Navigation">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#offerings">Offerings</a>
+          <a href="#wisdom">Daily Wisdom</a>
+          <a href="https://www.youtube.com/@divinetwinflame1111" target="_blank" rel="noopener noreferrer">YouTube</a>
+          <a href="https://divinetwinflame1111.com" target="_blank" rel="noopener noreferrer">divinetwinflame1111.com</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="yearSpan"></span> Deepali Kapoor &bull; Divine Twinflames 1111. All rights reserved.</p>
+        <p>You Are Your Own Great Healer</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== VANILLA JAVASCRIPT ==================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Dynamic Copyright Year
+      const yearSpan = document.getElementById('yearSpan');
+      if (yearSpan) {
+        yearSpan.textContent = new Date().getFullYear();
+      }
+
+      // 2. Mobile Hamburger Menu Toggle
+      const hamburgerBtn = document.getElementById('hamburgerBtn');
+      const mobileDrawer = document.getElementById('mobileDrawer');
+      const mobileLinks = document.querySelectorAll('.mobile-link');
+
+      if (hamburgerBtn && mobileDrawer) {
+        hamburgerBtn.addEventListener('click', () => {
+          const isOpen = mobileDrawer.classList.toggle('open');
+          hamburgerBtn.setAttribute('aria-expanded', String(isOpen));
+        });
+
+        mobileLinks.forEach(link => {
+          link.addEventListener('click', () => {
+            mobileDrawer.classList.remove('open');
+            hamburgerBtn.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      // 3. Interactive Offerings Tabs
+      const tabButtons = document.querySelectorAll('.tab-btn');
+      const tabPanels = document.querySelectorAll('.tab-panel');
+
+      tabButtons.forEach(button => {
+        button.addEventListener('click', () => {
+          const targetId = button.getAttribute('data-target');
+
+          tabButtons.forEach(btn => {
+            btn.classList.remove('active');
+            btn.setAttribute('aria-selected', 'false');
+          });
+
+          tabPanels.forEach(panel => {
+            panel.classList.remove('active');
+          });
+
+          button.classList.add('active');
+          button.setAttribute('aria-selected', 'true');
+
+          const targetPanel = document.getElementById(targetId);
+          if (targetPanel) {
+            targetPanel.classList.add('active');
+          }
+        });
+      });
+
+      // 4. Pre-select Offering in Form when clicking Offering Links
+      const serviceLinks = document.querySelectorAll('.select-service');
+      const serviceSelect = document.getElementById('clientService');
+
+      serviceLinks.forEach(link => {
+        link.addEventListener('click', () => {
+          const selectedValue = link.getAttribute('data-service');
+          if (serviceSelect && selectedValue) {
+            serviceSelect.value = selectedValue;
+          }
+        });
+      });
+
+      // 5. Daily Affirmation / Reflective Healing Insight Generator
+      const healingInsights = [
+        {
+          theme: 'Conscious Surrender',
+          quote: '“Surrender is not giving up on love; it is releasing the exhausting need to control when and how your path unfolds.”',
+          reflection: 'Reflection: Notice where your body feels tense today. Exhale slowly and allow the universe to carry what is beyond your control.'
+        },
+        {
+          theme: 'Self-Healing Sovereignty',
+          quote: '“You are your own great healer—every quiet moment you choose self-compassion over self-criticism rewrites your energetic story.”',
+          reflection: 'Reflection: Place a hand over your heart and ask, “What gentle kindness do I need from myself right now?”'
+        },
+        {
+          theme: 'Emotional Detachment',
+          quote: '“Detachment is loving without clinging, caring without losing your center, and honoring another soul’s journey while tending to your own.”',
+          reflection: 'Reflection: Gently call back any energy you have scattered into overthinking, and anchor it back into your own breath.'
+        },
+        {
+          theme: 'Trigger Alchemy',
+          quote: '“An emotional trigger is never a punishment; it is an old unhealed memory rising into the light so you can finally set it free.”',
+          reflection: 'Reflection: Instead of judging what hurts today, sit beside the feeling like a compassionate mentor.'
+        },
+        {
+          theme: 'Inner Alignment',
+          quote: '“When you become a peaceful home within yourself, you no longer chase external validation to feel whole.”',
+          reflection: 'Reflection: List three quiet blessings already present in your life at this exact moment.'
+        },
+        {
+          theme: 'Butterfly Transformation',
+          quote: '“Do not fear the stillness of the chrysalis—what feels like an ending is simply your soul preparing its wings.”',
+          reflection: 'Reflection: Honor your need for rest and solitude during seasons of deep inner transition.'
+        }
+      ];
+
+      let currentInsightIndex = 0;
+      const drawInsightBtn = document.getElementById('drawInsightBtn');
+      const oracleTheme = document.getElementById('oracleTheme');
+      const oracleQuote = document.getElementById('oracleQuote');
+      const oracleReflection = document.getElementById('oracleReflection');
+
+      if (drawInsightBtn && oracleTheme && oracleQuote && oracleReflection) {
+        drawInsightBtn.addEventListener('click', () => {
+          oracleQuote.classList.add('oracle-fade');
+          oracleReflection.classList.add('oracle-fade');
+
+          setTimeout(() => {
+            let nextIndex;
+            do {
+              nextIndex = Math.floor(Math.random() * healingInsights.length);
+            } while (nextIndex === currentInsightIndex && healingInsights.length > 1);
+
+            currentInsightIndex = nextIndex;
+            const chosen = healingInsights[currentInsightIndex];
+
+            oracleTheme.textContent = chosen.theme;
+            oracleQuote.textContent = chosen.quote;
+            oracleReflection.textContent = chosen.reflection;
+
+            oracleQuote.classList.remove('oracle-fade');
+            oracleReflection.classList.remove('oracle-fade');
+          }, 260);
+        });
+      }
+
+      // 6. Client Inquiry Form Validation & Confirmation Message
+      const clientForm = document.getElementById('clientForm');
+      const formConfirmation = document.getElementById('formConfirmation');
+      const confirmationMessage = document.getElementById('confirmationMessage');
+      const newInquiryBtn = document.getElementById('newInquiryBtn');
+
+      const groupName = document.getElementById('groupName');
+      const groupEmail = document.getElementById('groupEmail');
+      const groupMessage = document.getElementById('groupMessage');
+
+      const inputName = document.getElementById('clientName');
+      const inputEmail = document.getElementById('clientEmail');
+      const inputMessage = document.getElementById('clientMessage');
+
+      function isValidEmail(email) {
+        return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+      }
+
+      if (clientForm) {
+        clientForm.addEventListener('submit', (event) => {
+          event.preventDefault();
+          let isValid = true;
+
+          // Validate Name
+          if (!inputName.value.trim()) {
+            groupName.classList.add('has-error');
+            isValid = false;
+          } else {
+            groupName.classList.remove('has-error');
+          }
+
+          // Validate Email
+          if (!isValidEmail(inputEmail.value.trim())) {
+            groupEmail.classList.add('has-error');
+            isValid = false;
+          } else {
+            groupEmail.classList.remove('has-error');
+          }
+
+          // Validate Message
+          if (inputMessage.value.trim().length < 10) {
+            groupMessage.classList.add('has-error');
+            isValid = false;
+          } else {
+            groupMessage.classList.remove('has-error');
+          }
+
+          if (!isValid) return;
+
+          const nameVal = inputName.value.trim();
+          const serviceVal = serviceSelect.value;
+
+          confirmationMessage.textContent = `Namaste ${nameVal}, your inquiry regarding "${serviceVal}" has been received. Deepali’s team will respond shortly with available session slots and next steps.`;
+
+          clientForm.style.display = 'none';
+          formConfirmation.classList.add('visible');
+        });
+      }
+
+      if (newInquiryBtn && clientForm && formConfirmation) {
+        newInquiryBtn.addEventListener('click', () => {
+          clientForm.reset();
+          formConfirmation.classList.remove('visible');
+          clientForm.style.display = 'block';
+        });
+      }
+    });
+  </script>
+</body>
+</html>
